@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Growth Agency | Portfolio</title>
+    <!-- TailwindCSS CDN for Fast $0 Styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Alpine.js for Mobile Menu & Dynamic Interactivity -->
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</head>
+<body class="bg-[#0F172A] text-white font-sans antialiased scroll-smooth">
+
+    <!-- NAVIGATION BAR -->
+    <nav x-data="{ open: false }" class="fixed top-0 left-0 w-full bg-[#0F172A]/80 backdrop-blur-md z-50 border-b border-slate-800 px-6 py-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-black tracking-tight text-white flex items-center gap-2">
+                <span class="text-[#38BDF8]">&lt;/&gt;</span> NexusAgency
+            </a>
+
+            <div class="hidden md:flex gap-8 items-center text-slate-300 font-medium text-sm">
+                <a href="#services" class="hover:text-[#38BDF8] transition duration-200">Services</a>
+                <a href="#about" class="hover:text-[#38BDF8] transition duration-200">About Us</a>
+                <a href="#portfolio" class="hover:text-[#38BDF8] transition duration-200">Portfolio</a>
+                <a href="#contact" class="bg-[#38BDF8] text-slate-900 font-bold px-5 py-2 rounded-lg hover:bg-[#7dd3fc] transition duration-300">
+                    Get Started
+                </a>
+            </div>
+
+            <button @click="open = !open" class="md:hidden text-slate-300 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path x-show="!open" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    <path x-show="open" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div x-show="open" x-transition class="md:hidden mt-4 pt-4 border-t border-slate-800 flex flex-col gap-4 text-center">
+            <a href="#services" @click="open = false" class="text-slate-300 hover:text-[#38BDF8]">Services</a>
+            <a href="#about" @click="open = false" class="text-slate-300 hover:text-[#38BDF8]">About Us</a>
+            <a href="#portfolio" @click="open = false" class="text-slate-300 hover:text-[#38BDF8]">Portfolio</a>
+            <a href="#contact" @click="open = false" class="bg-[#38BDF8] text-slate-900 font-bold px-5 py-2 rounded-lg mx-auto w-full max-w-xs">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="min-h-screen flex flex-col justify-center items-center text-center px-4 relative overflow-hidden pt-20">
+        <div class="absolute w-[300px] h-[300px] bg-[#38BDF8] opacity-20 blur-[120px] rounded-full top-28"></div>
+
+        <span class="text-[#38BDF8] font-semibold tracking-wider uppercase text-sm mb-4 px-4 py-1 border border-[#38BDF8]/30 rounded-full bg-[#38BDF8]/10">
+            Welcome to Our Agency
+        </span>
+
+        <h1 class="text-4xl md:text-6xl font-extrabold max-w-4xl leading-tight mb-6">
+            We Build Modern Digital Solutions For Growing Businesses
+        </h1>
+
+        <p class="text-slate-400 text-lg md:text-xl max-w-2xl mb-8">
+            High-performance web development, automated workflows, and data-driven digital strategies designed for maximum growth.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4">
+            <a href="#contact" class="bg-[#38BDF8] text-slate-900 font-bold px-8 py-3 rounded-lg hover:bg-[#7dd3fc] transition duration-300">
+                Start Your Project
+            </a>
+            <a href="#services" class="border border-slate-700 hover:border-slate-500 font-medium px-8 py-3 rounded-lg transition duration-300">
+                Explore Services
+            </a>
+        </div>
+    </header>
+
+    <!-- SERVICES GRID SECTION -->
+    <section id="services" class="py-20 px-6 max-w-6xl mx-auto border-t border-slate-800/60">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-extrabold mb-4">Our Core Expertise</h2>
+            <p class="text-slate-400 text-lg max-w-xl mx-auto">Tailored high-impact tech and marketing services to scale your business online.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-slate-900/60 border border-slate-800 p-8 rounded-2xl hover:border-[#38BDF8]/50 transition duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 bg-[#38BDF8]/10 border border-[#38BDF8]/30 rounded-xl flex items-center justify-center text-[#38BDF8] mb-6 font-bold text-xl">&lt;&gt;</div>
+                    <h3 class="text-xl font-bold mb-3">Custom Web Development</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">Ultra-fast, mobile-optimized landing pages and high-converting web applications built with modern frameworks.</p>
+                </div>
+                <a href="#contact" class="text-[#38BDF8] font-semibold text-sm hover:underline">Learn More &rarr;</a>
+            </div>
+
+            <div class="bg-slate-900/60 border border-slate-800 p-8 rounded-2xl hover:border-[#38BDF8]/50 transition duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 bg-[#38BDF8]/10 border border-[#38BDF8]/30 rounded-xl flex items-center justify-center text-[#38BDF8] mb-6 font-bold text-xl">⚙</div>
+                    <h3 class="text-xl font-bold mb-3">AI & Process Automation</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">Automate operational workflows, lead pipelines, and dynamic customer support systems with AI-driven models.</p>
+                </div>
+                <a href="#contact" class="text-[#38BDF8] font-semibold text-sm hover:underline">Learn More &rarr;</a>
+            </div>
+
+            <div class="bg-slate-900/60 border border-slate-800 p-8 rounded-2xl hover:border-[#38BDF8]/50 transition duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 bg-[#38BDF8]/10 border border-[#38BDF8]/30 rounded-xl flex items-center justify-center text-[#38BDF8] mb-6 font-bold text-xl">📈</div>
+                    <h3 class="text-xl font-bold mb-3">SEO & Analytics Setup</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">First-party server-side tracking (SS-GTM & Meta CAPI) ensuring 100% conversion tracking accuracy and high ranking.</p>
+                </div>
+                <a href="#contact" class="text-[#38BDF8] font-semibold text-sm hover:underline">Learn More &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT US SECTION (NANO-STEP 3 BUILD) -->
+    <section id="about" class="py-20 px-6 max-w-6xl mx-auto border-t border-slate-800/60">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-[#38BDF8] font-semibold uppercase text-xs tracking-widest mb-2 block">Who We Are</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold mb-6 leading-tight">Engineering Digital Success With Open-Source Precision</h2>
+                <p class="text-slate-400 text-base leading-relaxed mb-6">
+                    We are a modern technology agency dedicated to building high-converting, lightning-fast digital assets. Our architecture runs strictly on lightweight, 100% free open-source tools to deliver enterprise performance with zero recurring costs.
+                </p>
+                <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-800">
+                    <div>
+                        <h4 class="text-2xl md:text-3xl font-black text-[#38BDF8]">100%</h4>
+                        <p class="text-slate-400 text-xs">Open Source</p>
+                    </div>
+                    <div>
+                        <h4 class="text-2xl md:text-3xl font-black text-[#38BDF8]">60FPS</h4>
+                        <p class="text-slate-400 text-xs">Fluid UI</p>
+                    </div>
+                    <div>
+                        <h4 class="text-2xl md:text-3xl font-black text-[#38BDF8]">$0</h4>
+                        <p class="text-slate-400 text-xs">SaaS Reliance</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-gradient-to-tr from-slate-900 to-slate-800 border border-slate-700/60 p-8 rounded-3xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-[#38BDF8]/10 rounded-full blur-2xl"></div>
+                <h3 class="text-xl font-bold mb-4">Our Core Directives</h3>
+                <ul class="space-y-3 text-sm text-slate-300">
+                    <li class="flex items-center gap-3"><span class="text-[#38BDF8]">✔</span> Zero-loss performance engineering</li>
+                    <li class="flex items-center gap-3"><span class="text-[#38BDF8]">✔</span> Privacy-first first-party tracking architecture</li>
+                    <li class="flex items-center gap-3"><span class="text-[#38BDF8]">✔</span> Responsive, accessible WCAG 2.1 UI design</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION (NANO-STEP 3 BUILD) -->
+    <section id="portfolio" class="py-20 px-6 max-w-6xl mx-auto border-t border-slate-800/60">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-extrabold mb-4">Featured Projects</h2>
+            <p class="text-slate-400 text-lg max-w-xl mx-auto">Explore some of our recent client builds and agency deployments.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-slate-900/80 border border-slate-800 rounded-2xl overflow-hidden hover:border-[#38BDF8]/40 transition duration-300">
+                <div class="h-48 bg-slate-800/80 flex items-center justify-center text-slate-500 font-bold">[ Project Preview 1 ]</div>
+                <div class="p-6">
+                    <span class="text-[#38BDF8] text-xs font-bold uppercase tracking-wider">Web Application</span>
+                    <h3 class="text-xl font-bold mt-1 mb-2">E-Commerce Growth Engine</h3>
+                    <p class="text-slate-400 text-sm">Ultra-fast static storefront with dynamic serverless cart integration.</p>
+                </div>
+            </div>
+
+            <div class="bg-slate-900/80 border border-slate-800 rounded-2xl overflow-hidden hover:border-[#38BDF8]/40 transition duration-300">
+                <div class="h-48 bg-slate-800/80 flex items-center justify-center text-slate-500 font-bold">[ Project Preview 2 ]</div>
+                <div class="p-6">
+                    <span class="text-[#38BDF8] text-xs font-bold uppercase tracking-wider">SaaS Landing Page</span>
+                    <h3 class="text-xl font-bold mt-1 mb-2">Automation Dashboard</h3>
+                    <p class="text-slate-400 text-sm">High-converting tech landing page integrated with First-Party CAPI tracking.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT LEAD FORM SECTION (NANO-STEP 3 BUILD) -->
+    <section id="contact" class="py-20 px-6 max-w-4xl mx-auto border-t border-slate-800/60">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-5xl font-extrabold mb-4">Start Your Project</h2>
+            <p class="text-slate-400 text-lg">Ready to build something great? Send us a message today.</p>
+        </div>
+
+        <form x-data="{ submitted: false }" @submit.prevent="submitted = true" class="bg-slate-900/90 border border-slate-800 p-8 rounded-3xl space-y-6">
+            <div x-show="!submitted" class="space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-300 mb-2">Your Name</label>
+                        <input type="text" required placeholder="Enter name" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#38BDF8]">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-300 mb-2">Email Address</label>
+                        <input type="email" required placeholder="name@example.com" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#38BDF8]">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-slate-300 mb-2">Project Details</label>
+                    <textarea rows="4" required placeholder="Describe your project..." class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#38BDF8]"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-[#38BDF8] text-slate-900 font-bold py-4 rounded-xl hover:bg-[#7dd3fc] transition duration-300">
+                    Send Project Inquiry
+                </button>
+            </div>
+
+            <div x-show="submitted" class="text-center py-8 space-y-3">
+                <div class="text-4xl">🎉</div>
+                <h3 class="text-2xl font-bold text-[#38BDF8]">Thank You!</h3>
+                <p class="text-slate-400 text-sm">Your project inquiry has been logged successfully. We will get back to you shortly.</p>
+            </div>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-slate-800/80 py-8 text-center text-slate-500 text-sm">
+        <p>&copy; 2026 NexusAgency. All rights reserved. Powered by 100% Free Open-Source Architecture.</p>
+    </footer>
+
+</body>
+</html>
